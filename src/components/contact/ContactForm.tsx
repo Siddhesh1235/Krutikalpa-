@@ -76,7 +76,6 @@ export function ContactForm() {
           <input
             type="text"
             {...register("fullName")}
-            placeholder="John Doe"
             className="w-full bg-zinc-50 dark:bg-[#0A0A0A] border border-zinc-300 dark:border-white/[0.1] rounded-xl px-4 py-3 text-sm text-zinc-900 dark:text-white placeholder-zinc-400 dark:placeholder-zinc-500 focus:outline-none focus:border-[#FF6B0A] transition-colors"
           />
           {errors.fullName && (
@@ -94,7 +93,6 @@ export function ContactForm() {
           <input
             type="email"
             {...register("email")}
-            placeholder="john@company.com"
             className="w-full bg-zinc-50 dark:bg-[#0A0A0A] border border-zinc-300 dark:border-white/[0.1] rounded-xl px-4 py-3 text-sm text-zinc-900 dark:text-white placeholder-zinc-400 dark:placeholder-zinc-500 focus:outline-none focus:border-[#FF6B0A] transition-colors"
           />
           {errors.email && (
@@ -114,7 +112,6 @@ export function ContactForm() {
           <input
             type="tel"
             {...register("phone")}
-            placeholder="+91 6364917021"
             className="w-full bg-zinc-50 dark:bg-[#0A0A0A] border border-zinc-300 dark:border-white/[0.1] rounded-xl px-4 py-3 text-sm text-zinc-900 dark:text-white placeholder-zinc-400 dark:placeholder-zinc-500 focus:outline-none focus:border-[#FF6B0A] transition-colors"
           />
           {errors.phone && (
@@ -158,7 +155,6 @@ export function ContactForm() {
         <textarea
           rows={4}
           {...register("message")}
-          placeholder="Please tell us about your project, current systems, timeline, and goals..."
           className="w-full bg-zinc-50 dark:bg-[#0A0A0A] border border-zinc-300 dark:border-white/[0.1] rounded-xl px-4 py-3 text-sm text-zinc-900 dark:text-white placeholder-zinc-400 dark:placeholder-zinc-500 focus:outline-none focus:border-[#FF6B0A] transition-colors"
         />
         {errors.message && (

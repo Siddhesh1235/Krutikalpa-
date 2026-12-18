@@ -126,7 +126,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       email: "info@krutikalpa.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Kohinoor B-Zone, First floor, 106, Baner Main Road",
+        streetAddress: "Kohinoor B-Zone, Office No. 106, 1st Floor, Near NH4 Highway, Baner",
         addressLocality: "Pune",
         addressRegion: "Maharashtra",
         postalCode: "411045",

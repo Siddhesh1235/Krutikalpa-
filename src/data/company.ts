@@ -71,20 +71,20 @@ export const companyData: CompanyInfo = {
     alternatePhone: "",
     whatsapp: "+916364917021",
     address: {
-      building: "106 First Floor, Kohinoor B-Zone  ",
-      street: "Baner Main Road",
+      building: "Kohinoor B-Zone, Office No. 106, 1st Floor",
+      street: "Near NH4 Highway",
       area: "Baner",
       city: "Pune",
       state: "Maharashtra",
       pincode: "411045",
       country: "India",
-      full: "Kohinoor B-Zone, First floor, 106, Baner, Pune, Maharashtra – 411045, India",
+      full: "Kohinoor B-Zone, Office No. 106, 1st Floor, Near NH4 Highway, Baner, Pune, Maharashtra – 411045, India",
       // Full google.com/maps link: the maps.app.goo.gl short link is blocked on
       // some networks (times out), while google.com/maps loads everywhere.
       mapsUrl:
         "https://www.google.com/maps/search/?api=1&query=" +
         encodeURIComponent(
-          "KrutiKalpa Solutions, 106 First Floor, Kohinoor B-Zone, Baner, Pune, Maharashtra 411045"
+          "KrutiKalpa Solutions, Kohinoor B-Zone, Office No. 106, Baner, Pune, Maharashtra 411045"
         ),
     },
   },

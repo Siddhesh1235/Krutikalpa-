@@ -166,7 +166,15 @@ export default function AboutPage() {
                 </p>
                 <div className="mt-2 flex items-start gap-1.5 text-xs">
                   <MapPin className="corporate-identity-location-icon mt-0.5 h-3.5 w-3.5 shrink-0" />
-                  <span>{companyData.contact.address.full}</span>
+                  <a
+                    href={companyData.contact.address.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Open in Google Maps"
+                    className="hover:text-[#FF6B0A] hover:underline transition-colors"
+                  >
+                    {companyData.contact.address.full}
+                  </a>
                 </div>
               </div>
             </div>

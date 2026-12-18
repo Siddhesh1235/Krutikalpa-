@@ -81,7 +81,7 @@ export function JsonLd({ type = "Organization", data, breadcrumbs }: JsonLdProps
     ],
     address: {
       "@type": "PostalAddress",
-      streetAddress: `${companyData.contact.address.building}, ${companyData.contact.address.street}`,
+      streetAddress: `${companyData.contact.address.building}, ${companyData.contact.address.street}, ${companyData.contact.address.area}`,
       addressLocality: companyData.contact.address.city,
       addressRegion: companyData.contact.address.state,
       postalCode: companyData.contact.address.pincode,

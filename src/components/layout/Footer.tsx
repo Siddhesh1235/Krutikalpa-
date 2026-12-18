@@ -166,8 +166,9 @@ export function Footer() {
 
     <div className="min-w-0">
       {/* Building Address - First */}
-      <p className="text-[11px] sm:text-xs leading-5 text-zinc-500 dark:text-zinc-500 group-hover:text-[#FF6B0A] transition-colors">
+      <p className="text-[11px] sm:text-xs leading-5 text-zinc-500 dark:text-zinc-500 group-hover:!text-[#FF6B0A] transition-colors">
         {companyData.contact.address.building},{" "}
+        {companyData.contact.address.street},{" "}
         {companyData.contact.address.area}
       </p>
 

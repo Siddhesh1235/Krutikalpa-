@@ -145,7 +145,16 @@ export default function TermsPage() {
                 <strong className="text-[#171717] dark:text-white">CIN:</strong> {companyData.cin}
               </p>
               <p>
-                <strong className="text-[#171717] dark:text-white">Address:</strong> {companyData.contact.address.full}
+                <strong className="text-[#171717] dark:text-white">Address:</strong>{" "}
+                <a
+                  href={companyData.contact.address.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Open in Google Maps"
+                  className="hover:text-[#FF6B0A] hover:underline transition-colors"
+                >
+                  {companyData.contact.address.full}
+                </a>
               </p>
               <p>
                 <strong className="text-[#171717] dark:text-white">Email:</strong>{" "}

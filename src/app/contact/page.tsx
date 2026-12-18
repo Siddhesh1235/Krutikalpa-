@@ -101,12 +101,18 @@ export default function ContactPage() {
                   <h3 className="text-sm font-bold text-[#171717] dark:text-white uppercase tracking-wider mb-1">
                     Headquarters
                   </h3>
-                  <p className="text-sm text-[#52525B] dark:text-zinc-300 leading-relaxed">
+                  <a
+                    href={companyData.contact.address.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Open in Google Maps"
+                    className="block text-sm text-[#52525B] dark:text-zinc-300 leading-relaxed"
+                  >
                     {companyData.contact.address.building}, {companyData.contact.address.street},{" "}
                     {companyData.contact.address.area}, {companyData.contact.address.city},{" "}
                     {companyData.contact.address.state} &ndash; {companyData.contact.address.pincode},{" "}
                     {companyData.contact.address.country}
-                  </p>
+                  </a>
                   <a
                     href={companyData.contact.address.mapsUrl}
                     target="_blank"
